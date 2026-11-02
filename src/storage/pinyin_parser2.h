@@ -82,6 +82,10 @@ typedef struct {
     const char * m_yunmu;
 } double_pinyin_scheme_fallback_item_t;
 
+typedef struct {
+    const char * m_t9_pinyin_input;
+    const char ** m_t9_pinyin_string;
+}t9_pinyin_index_item_t;
 
 typedef GArray * ParseValueVector;
 
